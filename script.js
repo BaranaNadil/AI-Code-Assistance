@@ -10,7 +10,7 @@ const successMessage = document.getElementById('success-message');
 
 // API configuration
 const API_URL = 'https://openrouter.ai/api/v1/chat/completions';
-const API_KEY = 'sk-or-v1-19eafcfc70a0fb4207033808a62d9c620afca211c9098sc71ea308332562714b4'; // Replace with your actual OpenRouter API key
+const API_KEY = 'Add your API key here';
 const MODEL = 'stepfun/step-3.5-flash:free';
 
 // Event listeners
