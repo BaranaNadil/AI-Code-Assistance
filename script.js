@@ -65,7 +65,7 @@ function formatExplanationText(raw) {
 
 // API configuration
 const API_URL = 'https://openrouter.ai/api/v1/chat/completions';
-const API_KEY = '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';
+const API_KEY = 'ADD API KEY HERE';
 const MODEL = 'stepfun/step-3.5-flash:free';
 
 // Event listeners
